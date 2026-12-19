@@ -1,0 +1,32 @@
+{
+  "name": "@mierkhat/copy",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mierkhat/frontend.git",
+    "directory": "copy"
+  },
+  "bugs": {
+    "url": "https://github.com/Mierkhat/frontend/issues"
+  },
+  "homepage": "https://github.com/Mierkhat/frontend#readme",
+  "description": "Shared typed Mierkhat interface copy."
+}

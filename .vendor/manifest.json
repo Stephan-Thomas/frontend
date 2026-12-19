@@ -1,0 +1,9 @@
+{
+  "package": "@mierkhat/sdk",
+  "version": "0.1.0",
+  "source_repository": "https://github.com/Mierkhat/backend",
+  "source_sdk_tree": "eb0a7c8cc8fbe9f336197601c9f2499987422b0c",
+  "archive": "mierkhat-sdk-0.1.0-eb0a7c8cc8fb.tgz",
+  "sha256": "0b04fc61a460c0cc51a0534a5fe86479cdfdb3985a172c5213e4b846543085c1",
+  "source_commit": "89bdca6fb966aeb14471cc4c90484471d02ed683"
+}
